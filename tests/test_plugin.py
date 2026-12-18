@@ -66,6 +66,22 @@ def test_every_channel_installs_the_plugin_from_plugin_and_finds_its_skills():
         assert icon.startswith("./") and (PLUGIN / icon).is_file()
     # OpenAI's directory lists a plugin whose skill runs a local program as Desktop only.
     assert codex["requires_local_executor"] is True
+    # The categories OpenAI's directory accepts, from its plugin submission errors reference.
+    assert interface["category"] in {
+        "Productivity",
+        "Creativity",
+        "Developer Tools",
+        "Business & Operations",
+        "Data & Analytics",
+        "Communication",
+        "Education & Research",
+        "Security",
+        "Finance",
+        "Healthcare",
+        "Travel",
+        "Entertainment",
+        "Other",
+    }
     assert 0 < len(interface["capabilities"]) <= 20
     assert all(0 < len(label) <= 120 for label in interface["capabilities"])
     assert (PLUGIN / codex["skills"]).resolve() == SKILLS

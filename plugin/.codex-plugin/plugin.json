@@ -17,7 +17,7 @@
     "shortDescription": "Editable CAD from documents",
     "longDescription": "Turn a paper, patent or datasheet into an editable CAD model, STEP files and dimensioned part drawings. Trace dimensions back to the source, see which ones were proposed and check the geometry against published values. For mechanisms with joints, export a kinematic model for MuJoCo. Runs locally with uv and needs internet access on first use to download dependencies.",
     "developerName": "Vini Rezanejad",
-    "category": "Engineering",
+    "category": "Developer Tools",
     "capabilities": ["Rebuild CAD from documents", "Check geometry against sources", "Export STEP and MuJoCo"],
     "websiteURL": "https://github.com/Vini-41/cad-reverse-engineer",
     "supportURL": "https://github.com/Vini-41/cad-reverse-engineer/issues",
